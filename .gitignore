@@ -1,0 +1,5 @@
+testnet-secret.txt
+__pycache__/
+*.pyc
+SUBMISSION-DRAFT.md
+SUBMISSION-FINAL.md
