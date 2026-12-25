@@ -1,0 +1,14 @@
+{
+  "allowed_assets": ["XLM"],
+  "allowlist": ["GAOHIHV6DI25JQSMV4L3LE6FJRGNPOUDF35E3ZOC27TX5FCN4SJQ27TW"],
+  "daily_cap_xlm": 50,
+  "per_tx_cap_xlm": 10,
+  "require_memo": true
+}
+
+
+
+
+
+
+
